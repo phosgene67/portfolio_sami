@@ -3,10 +3,10 @@ export const projectsData = [
     id: 1,
     title: "SEAHAWK-Underwater ROV (Remotely Operated Vehicle)",
     description: "Designed and built a fully operational underwater robot with 8 BLDC thrusters controlled via Ethernet. Features real-time telemetry streaming, live video feed, PID-based stabilization, and 4 control modes (Manual, Stabilize, Depth Hold, Heading Hold).",
-    technologies: ["Python", "Arduino Mega", "Robotics", "PyQt6"],
+    technologies: ["Python", "Arduino Mega", "Robotics", "ROS2", "Gazebo", "CAD"],
     githubUrl: "https://github.com/phosgene67/SEAHAWK--underwater-rov",
     demoUrl: null,
-    status: "Completed",
+    status: "Under development",
     image: "/images/SeaHawk3d_design.png"
   },
    {
@@ -49,8 +49,18 @@ export const projectsData = [
     status: "Completed",
     image: "/images/object-avoiding-robot-project.svg"
   },
-  {
+   {
     id: 6,
+    title: "VESTA DCB:wireless charging based  Dust Cleaner Bot",
+    description: "Autonomous DCB that detects and avoids obstacles in real-time using ultrasonic sensors. Features intelligent navigation algorithm, dual motor with differential drive control, and 120+ minutes battery life.",
+    technologies: ["ESP32", "CAD", "Circuit Design", "wireless charging"],
+    githubUrl: "https://github.com/phosgene67/VESTA_DCB",
+    demoUrl: null,
+    status: "Under development",
+    image: "public/images/VestaDCB.png"
+  },
+  {
+    id: 7,
     title: "Monocular depth estimation",
     description: "Monocular depth estimation is the task of predicting per-pixel scene depth (distance from the camera) using only a single 2D image, without stereo pairs or dedicated depth sensors. It relies on learned visual cues—like object size, texture gradients, occlusion, and perspective—typically via deep neural networks trained on datasets with ground-truth depth (from LiDAR or stereo) to generalize this estimation to new scenes",
     technologies: ["OpenCV", "Tensorflow", "Python", "Sensors"],
@@ -60,13 +70,13 @@ export const projectsData = [
     image: "/images/mde.jpg"
   },
   {
-    id: 6,
+    id: 8,
     title: "LFRSIM",
     description: "PIDsim is a desktop simulation project for learning and experimenting with PID-controlled line following robots",
     technologies: ["Python", "Pygame ", "Numpy", "Matplotlib"],
     githubUrl: "https://github.com/phosgene67/LFRSIM",
     demoUrl: null,
-    status: "Under development",
+    status: "completed",
     image: "/images/lfr_sim.jpg"
   }
 ]
