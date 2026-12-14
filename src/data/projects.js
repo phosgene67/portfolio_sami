@@ -57,7 +57,7 @@ export const projectsData = [
     githubUrl: "https://github.com/phosgene67/VESTA_DCB",
     demoUrl: null,
     status: "Under development",
-    image: "public/images/VestaDCB.png"
+    image: "/images/VestaDCB.png"
   },
   {
     id: 7,
